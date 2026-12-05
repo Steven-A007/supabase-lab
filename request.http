@@ -7,13 +7,16 @@ Content-Type: application/json
 { "nombre": "Maria" }
 
 ###
-GET http://localhost:3001/usuarios/1
+GET http://localhost:3001/usuarios/9
 
 ###
-PUT http://localhost:3001/usuarios/1
+PUT http://localhost:3001/usuarios/9
 Content-Type: application/json
 
 { "nombre": "Carla" }
 
 ###
-DELETE http://localhost:3001/usuarios/1
+DELETE http://localhost:3001/usuarios/9
+
+###
+GET http://localhost:3001/usuarios
